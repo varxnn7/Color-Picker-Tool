@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modern Color Picker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="color-picker-container">
+        <h2>Color Picker</h2>
+        
+        <div class="preview-box" id="previewBox"></div>
+
+        <div class="controls">
+            <div class="control-group">
+                <label for="hue">Hue</label>
+                <input type="range" id="hue" min="0" max="360" value="180" class="slider hue-slider">
+            </div>
+
+            <div class="control-group">
+                <label for="saturation">Saturation</label>
+                <input type="range" id="saturation" min="0" max="100" value="50" class="slider">
+            </div>
+
+            <div class="control-group">
+                <label for="lightness">Lightness</label>
+                <input type="range" id="lightness" min="0" max="100" value="50" class="slider">
+            </div>
+        </div>
+
+        <div class="output-container">
+            <div class="output-field">
+                <span class="label">HEX:</span>
+                <input type="text" id="hexOutput" placeholder="e.g. #FF5733">
+                <button class="copy-btn" onclick="copyToClipboard('hexOutput')">Copy</button>
+            </div>
+            
+            <div class="output-field">
+                <span class="label">RGB:</span>
+                <input type="text" id="rgbOutput" placeholder="e.g. rgb(255, 87, 51)">
+                <button class="copy-btn" onclick="copyToClipboard('rgbOutput')">Copy</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
